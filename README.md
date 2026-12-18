@@ -10,6 +10,12 @@ Rust · Win32 · Windows Filtering Platform · Local AI
 
 </div>
 
+> **Closed source · Portfolio only**  
+> AEGIS is a closed-source project. Its source code is not distributed. This repository contains only documentation and screenshots.
+>
+> **Código fechado · Apenas para portfólio**  
+> O AEGIS é um projeto de código fechado. O código-fonte não é distribuído. Este repositório contém apenas documentação e capturas de tela.
+
 ![AEGIS live monitor showing running processes, CPU, memory, GPU, upload and download rates over two minutes](images/monitor.png)
 
 ## English
